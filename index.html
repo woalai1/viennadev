@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ViennaDev – kleine Entwicklergruppe aus Wien</title>
+<meta name="description" content="ViennaDev ist eine kleine Entwicklergruppe aus Wien. Wir bauen schlanke Apps, die ein echtes Problem lösen – ohne Tracking, ohne Abo-Zwang.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root{
+    --b:#0c2040; --b2:#16325c; --w:#ffffff; --t:#e8eef7; --m:#9fb3cc;
+    --a:#3b82f6; --g:#34d399;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--b);color:var(--t);line-height:1.6}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  header{padding:28px 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  header img{width:48px;height:48px;border-radius:12px}
+  .brand{font-weight:800;font-size:20px;letter-spacing:.2px}
+  nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
+  nav a{color:var(--m);text-decoration:none}
+  nav a:hover{color:#fff}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 60px}
+  .hero h1{font-size:44px;line-height:1.15;margin:0 0 16px}
+  .hero p{font-size:18px;color:var(--m);margin:0 0 28px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{background:var(--a);color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:700}
+  .btn.ghost{background:transparent;border:1px solid #2b4a72;color:#cfe0f5}
+  .hero img{width:100%;border-radius:18px}
+  h2{font-size:30px;margin:70px 0 8px}
+  .lead{color:var(--m);margin:0 0 28px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--b2);border:1px solid #23426e;border-radius:16px;padding:22px;
+        display:flex;flex-direction:column}
+  .card h3{margin:0 0 8px;font-size:17px}
+  .card p{margin:0;color:var(--m);font-size:15px}
+  .card .more{margin-top:auto;padding-top:16px}
+  .card .more a{color:#cfe0f5;text-decoration:none;font-weight:600;font-size:15px}
+  .card .more a:hover{text-decoration:underline}
+  .sym{font-size:22px;display:block;margin-bottom:10px}
+  .tag{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+       color:var(--m);border:1px solid #23426e;border-radius:99px;padding:3px 10px;margin-bottom:10px}
+  .app-icon{width:64px;height:64px;border-radius:16px;display:block;margin-bottom:14px}
+  footer{margin-top:80px;padding:32px 0;border-top:1px solid #23426e;color:var(--m);font-size:14px}
+  footer a{color:#cfe0f5}
+  @media(max-width:760px){
+    .hero{grid-template-columns:1fr}
+    .grid,.grid.two{grid-template-columns:1fr}
+    .hero h1{font-size:32px}
+    nav{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="ViennaDev Logo">
+    <div class="brand">ViennaDev</div>
+    <nav>
+      <a href="#apps">Apps</a>
+      <a href="#ueber">Über uns</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Kleine Entwicklergruppe<br>aus Wien.<br>Apps, die ein Problem lösen.</h1>
+      <p>Wir sind ein paar Leute, die Software bauen, weil sie ihnen selbst fehlt.
+         Keine großen Roadmaps, keine Investoren – nur Werkzeuge, die im Alltag
+         tatsächlich funktionieren.</p>
+      <div class="btns">
+        <a class="btn" href="#apps">Unsere Apps</a>
+        <a class="btn ghost" href="#kontakt">Kontakt aufnehmen</a>
+      </div>
+    </div>
+    <img src="hero.png" alt="ViennaDev – Apps für den Alltag" onerror="this.style.display='none'">
+  </section>
+
+  <h2 id="apps">Was wir bauen</h2>
+  <p class="lead">Wenige Apps, jede mit einem klaren Job.</p>
+  <div class="grid two">
+    <div class="card">
+      <img class="app-icon" src="anker-icon.png" alt="Anker Wächter Icon">
+      <span class="tag">Android · Segeln</span>
+      <h3>Anker Wächter</h3>
+      <p>GPS-Ankerwache mit lautem Alarm, der auch im Nicht-Stören-Modus und bei
+         gesperrtem Bildschirm durchkommt. Merkt sich die Ankerposition, vergleicht
+         alle 10 Sekunden mit dem GPS und warnt, bevor das Boot schwojt.</p>
+      <div class="more"><a href="https://woalai1.github.io/anker-landing/">Zur App →</a></div>
+    </div>
+    <div class="card">
+      <img class="app-icon" src="icon.png" alt="ViennaDev">
+      <span class="tag">Platz für das Nächste</span>
+      <h3>Und was als Nächstes kommt</h3>
+      <p>Wir arbeiten an weiteren kleinen Werkzeugen. Kein Terminversprechen –
+         was fertig ist und sich bewährt, kommt hier dazu.</p>
+      <div class="more"><a href="https://github.com/woalai1">Auf GitHub ansehen →</a></div>
+    </div>
+  </div>
+
+  <h2 id="ueber">Über uns</h2>
+  <p class="lead">Entwickler aus Wien, die Apps für echte Situationen bauen.</p>
+  <div class="grid">
+    <div class="card"><span class="sym">🛠</span><h3>Werkzeuge statt Spielzeug</h3>
+      <p>Jede App löst ein Problem, das wir selbst hatten. Features kommen nur
+         dazu, wenn sie nachts oder unterwegs helfen.</p></div>
+    <div class="card"><span class="sym">🔒</span><h3>Lokal und ohne Tracking</h3>
+      <p>Daten bleiben am Gerät, wo es geht. Keine Analyse-, Werbe- oder
+         Crash-Reporting-Dienste, keine Konten, kein Abo-Zwang.</p></div>
+    <div class="card"><span class="sym">🌏</span><h3>Offen und direkt</h3>
+      <p>Wir sind eine kleine Gruppe. Fragen, Fehlerberichte und Wünsche
+         gehen direkt an die Leute, die den Code geschrieben haben.</p></div>
+  </div>
+
+  <h2 id="kontakt">Kontakt</h2>
+  <p class="lead">Am schnellsten per E-Mail.</p>
+  <div class="card">
+    <h3>Schreib uns</h3>
+    <p><a href="mailto:waigner66@gmail.com" style="color:#cfe0f5;font-weight:600">waigner66@gmail.com</a></p>
+  </div>
+
+  <footer>
+    <p>© ViennaDev · Wien · <a href="mailto:waigner66@gmail.com">waigner66@gmail.com</a></p>
+    <p><a href="https://woalai1.github.io/anker-landing/impressum.html">Impressum</a> ·
+       <a href="https://woalai1.github.io/anker-landing/datenschutz.html">Datenschutz</a></p>
+  </footer>
+</div>
+</body>
+</html>
